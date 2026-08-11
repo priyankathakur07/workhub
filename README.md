@@ -17,36 +17,3 @@ where the development team is responsible for analyzing requirements, designing 
 architecture, creating the database schema, implementing APIs, and documenting the
 system.
 
-
-workhub/
-│
-├── .env
-├── .gitignore
-├── requirements.txt
-├── README.md
-│
-├── app/
-│   ├── main.py
-│   │
-│   ├── core/
-│   │   ├── config.py
-│   │   ├── database.py
-│   │   └── security.py
-│   │
-│   ├── dependencies/
-│   │   └── auth.py
-│   │
-│   └── modules/
-│       ├── auth/
-│       │   ├── router.py
-│       │   ├── schemas.py
-│       │   ├── service.py
-│       │   └── models.py
-│       │
-│       └── users/
-│           ├── router.py
-│           ├── schemas.py
-│           ├── service.py
-│           └── models.py
-│
-└── tests/
