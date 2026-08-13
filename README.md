@@ -17,3 +17,12 @@ where the development team is responsible for analyzing requirements, designing 
 architecture, creating the database schema, implementing APIs, and documenting the
 system.
 
+Admin
+ can create Manager
+ can create Developer
+
+Manager
+ can create Developer
+
+Developer
+ cannot create users

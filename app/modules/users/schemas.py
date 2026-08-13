@@ -1,8 +1,11 @@
-from pydantic import BaseModel, EmailStr
+from pydantic import BaseModel, EmailStr, Field
+from app.modules.users.enums import UserRole
 
 
 class UserCreate(BaseModel):
     name: str
     email: EmailStr
     password: str
-    role_id: int
+    role: UserRole = Field(
+        examples=["employee"]
+    )

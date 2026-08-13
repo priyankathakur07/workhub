@@ -3,7 +3,7 @@ from logging.config import fileConfig
 from sqlalchemy import engine_from_config
 from sqlalchemy import pool
 from app.core.database import Base
-from app.modules.roles.models import Role
+
 from app.modules.users.models import User
 from app.modules.projects.models import Project
 from app.modules.projects.project_members import ProjectMember
